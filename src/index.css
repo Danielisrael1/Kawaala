@@ -418,7 +418,8 @@ a {
 }
 
 .hero-copy {
-  max-width: 800px;
+  width: 100%;
+  max-width: none;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -439,7 +440,7 @@ a {
 .hero-lead {
   font-size: clamp(1.02rem, 1.4vw, 1.16rem);
   color: var(--ink-light-muted);
-  max-width: 52ch;
+  max-width: 68ch;
   margin: 0;
   line-height: 1.65;
 }
@@ -1442,6 +1443,10 @@ html.has-scroll-reveal main > section[data-scroll-reveal].is-visible {
     min-height: 100vh;
     min-height: 100svh;
     padding: 112px 0 32px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.15rem, 8.5vw, 3.2rem);
   }
 
   .leader-card {
