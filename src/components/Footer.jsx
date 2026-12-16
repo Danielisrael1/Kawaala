@@ -6,7 +6,10 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <h2 className="footer-title">{churchInfo.name}</h2>
+            <div className="footer-brand">
+              <img className="footer-logo" src="/church-logo.jpeg" alt="" aria-hidden="true" />
+              <h2 className="footer-title">{churchInfo.name}</h2>
+            </div>
             <p className="footer-tagline">{churchInfo.closingTagline}</p>
             <p className="footer-subtitle">{churchInfo.subtitle}</p>
 
