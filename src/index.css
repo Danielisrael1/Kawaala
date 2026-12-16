@@ -370,13 +370,15 @@ a {
 
 /* Standout Atmospheric Hero */
 .hero-section {
+  --hero-top-space: clamp(112px, 15vh, 148px);
+  --hero-bottom-space: 40px;
   position: relative;
   min-height: 100vh;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding: clamp(112px, 15vh, 148px) 0 40px;
+  padding: var(--hero-top-space) 0 var(--hero-bottom-space);
   background-color: var(--bg-navy-deep);
   color: var(--ink-light);
   overflow: hidden;
@@ -414,12 +416,14 @@ a {
   z-index: 2;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100vh - var(--hero-top-space) - var(--hero-bottom-space));
+  min-height: calc(100svh - var(--hero-top-space) - var(--hero-bottom-space));
   gap: 28px;
 }
 
 .hero-copy {
-  width: 100%;
-  max-width: none;
+  max-width: 800px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -440,7 +444,7 @@ a {
 .hero-lead {
   font-size: clamp(1.02rem, 1.4vw, 1.16rem);
   color: var(--ink-light-muted);
-  max-width: 68ch;
+  max-width: 52ch;
   margin: 0;
   line-height: 1.65;
 }
@@ -1440,13 +1444,11 @@ html.has-scroll-reveal main > section[data-scroll-reveal].is-visible {
 
 @media (max-width: 720px) {
   .hero-section {
+    --hero-top-space: 112px;
+    --hero-bottom-space: 32px;
     min-height: 100vh;
     min-height: 100svh;
-    padding: 112px 0 32px;
-  }
-
-  .hero-title {
-    font-size: clamp(2.15rem, 8.5vw, 3.2rem);
+    padding: var(--hero-top-space) 0 var(--hero-bottom-space);
   }
 
   .leader-card {
