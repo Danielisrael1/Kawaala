@@ -57,12 +57,27 @@ export default function SeniorPastor() {
           </article>
         </div>
 
-        <div className="pastor-pillars" aria-label="Additional church leaders">
-          {additionalLeaders.map(({ title, name }) => (
-            <span key={title} className="pillar-tag">
-              {title}: {name}
-            </span>
-          ))}
+        <div className="additional-leadership">
+          <h3 className="section-heading additional-leadership-heading">
+            Youth &amp; Church Leadership
+          </h3>
+          <div className="additional-leaders-grid">
+            {additionalLeaders.map(({ title, name, image }) => (
+              <article key={title} className="leader-card">
+                <div className="leader-card-photo">
+                  <img
+                    src={image}
+                    alt={`${name}, ${title} at Kawaala Gospel Center Church`}
+                    loading="lazy"
+                  />
+                </div>
+                <div className="leader-card-body">
+                  <span className="leader-role-badge">{title}</span>
+                  <h4 className="leader-card-name">{name}</h4>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>

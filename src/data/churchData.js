@@ -6,6 +6,8 @@ import prayerTeaching from '../assets/images/prayer-teaching.jpg';
 import communityGathering from '../assets/images/community-gathering.jpg';
 import welcomeNoticeboard from '../assets/images/welcome-noticeboard.jpg';
 import churchMinister from '../assets/images/church-minister.jpg';
+import youthPastorPortrait from '../assets/images/youth-pastor.jpg';
+import churchAdministratorPortrait from '../assets/images/church-administrator.jpg';
 
 export const churchInfo = {
   name: 'Kawaala Gospel Center Church',
@@ -21,8 +23,12 @@ export const churchContacts = {
 };
 
 export const additionalLeaders = [
-  { title: 'Youth Pastor', name: 'Rukidi Wilson Mekey' },
-  { title: 'Church Administrator', name: 'Kabajumba Michelle' },
+  { title: 'Youth Pastor', name: 'Rukidi Wilson Mekey', image: youthPastorPortrait },
+  {
+    title: 'Church Administrator',
+    name: 'Kabajumba Michelle',
+    image: churchAdministratorPortrait,
+  },
 ];
 
 export const aboutParagraphs = [
