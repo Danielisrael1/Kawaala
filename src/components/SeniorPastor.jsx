@@ -1,4 +1,4 @@
-import { outreachCoordinator, seniorPastor } from '../data/churchData';
+import { additionalLeaders, outreachCoordinator, seniorPastor } from '../data/churchData';
 
 export default function SeniorPastor() {
   return (
@@ -55,6 +55,14 @@ export default function SeniorPastor() {
               </div>
             </div>
           </article>
+        </div>
+
+        <div className="pastor-pillars" aria-label="Additional church leaders">
+          {additionalLeaders.map(({ title, name }) => (
+            <span key={title} className="pillar-tag">
+              {title}: {name}
+            </span>
+          ))}
         </div>
       </div>
     </section>

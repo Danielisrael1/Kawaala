@@ -1,4 +1,4 @@
-import { churchInfo } from '../data/churchData';
+import { churchContacts, churchInfo } from '../data/churchData';
 
 export default function Footer() {
   return (
@@ -9,6 +9,18 @@ export default function Footer() {
             <h2 className="footer-title">{churchInfo.name}</h2>
             <p className="footer-tagline">{churchInfo.closingTagline}</p>
             <p className="footer-subtitle">{churchInfo.subtitle}</p>
+
+            <h3 className="footer-col-heading">Contact</h3>
+            <ul className="footer-links">
+              {churchContacts.phoneNumbers.map((phone) => (
+                <li key={phone}>
+                  <a href={`tel:${phone}`}>{phone}</a>
+                </li>
+              ))}
+              <li>
+                <a href={`mailto:${churchContacts.email}`}>{churchContacts.email}</a>
+              </li>
+            </ul>
           </div>
 
           <div>

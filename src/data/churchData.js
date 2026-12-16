@@ -15,6 +15,16 @@ export const churchInfo = {
   closingTagline: "Growing in Christ, Transforming Lives and Advancing God's Kingdom.",
 };
 
+export const churchContacts = {
+  phoneNumbers: ['0772538343', '0701538343'],
+  email: 'stevenkyebambe@gmail.com',
+};
+
+export const additionalLeaders = [
+  { title: 'Youth Pastor', name: 'Rukidi Wilson Mekey' },
+  { title: 'Church Administrator', name: 'Kabajumba Michelle' },
+];
+
 export const aboutParagraphs = [
   'Kawaala Gospel Center Church is a Christ-centered, Bible-believing Christian church committed to preaching the Gospel of Jesus Christ, making disciples, building strong Christian families and transforming lives through the power of the Holy Spirit.',
   "We believe that Jesus Christ is the foundation of our faith and that every person deserves an opportunity to experience God's love, receive salvation and grow in a personal relationship with Him.",
