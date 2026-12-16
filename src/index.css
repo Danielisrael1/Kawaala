@@ -229,19 +229,30 @@ a {
   top: 0;
   left: 0;
   right: 0;
+  width: 100%;
+  max-width: calc(var(--max-width) + 48px);
+  margin-inline: auto;
   z-index: 50;
   background-color: transparent;
   backdrop-filter: none;
   border-bottom: 1px solid transparent;
   transition: background-color 0.28s ease, border-color 0.28s ease,
-    box-shadow 0.28s ease, backdrop-filter 0.28s ease;
+    box-shadow 0.28s ease, backdrop-filter 0.28s ease, top 0.28s ease,
+    width 0.28s ease, border-radius 0.28s ease;
 }
 
 .site-header.is-scrolled {
+  top: 12px;
+  width: calc(100% - 32px);
   background-color: rgba(250, 248, 244, 0.96);
   backdrop-filter: blur(12px);
-  border-bottom-color: var(--border-subtle);
+  border-color: var(--border-subtle);
+  border-radius: var(--radius-pill);
   box-shadow: var(--shadow-sm);
+}
+
+.site-header.is-scrolled.has-open-menu {
+  border-radius: var(--radius-lg);
 }
 
 .header-inner {

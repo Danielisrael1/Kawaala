@@ -24,7 +24,11 @@ export default function Header() {
   }, []);
 
   return (
-    <header className={`site-header ${isScrolled ? 'is-scrolled' : ''}`}>
+    <header
+      className={`site-header ${isScrolled ? 'is-scrolled' : ''} ${
+        menuOpen ? 'has-open-menu' : ''
+      }`}
+    >
       <div className="container header-inner">
         <a href="#top" className="brand-mark" aria-label={churchInfo.name}>
           <img className="brand-logo" src="/church-logo.jpeg" alt="" aria-hidden="true" />
