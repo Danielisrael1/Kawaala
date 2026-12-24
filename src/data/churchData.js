@@ -114,6 +114,8 @@ export const outreachCoordinator = {
   focus: ['Evangelism & Missions', 'Community Compassion', 'Hospitality'],
 };
 
+export const leadershipTeam = [outreachCoordinator, ...additionalLeaders];
+
 export const beliefs = [
   {
     numeral: 'I',
@@ -221,6 +223,7 @@ export const galleryItems = [
     alt: 'Families, parents, and children seated together during Sunday service at Kawaala Gospel Center Church',
     caption: 'Families Growing Together in Christ',
     category: 'Fellowship',
+    tags: ['Children', 'Women'],
     objectPosition: 'center center',
     span: 'standard',
   },
@@ -239,6 +242,7 @@ export const galleryItems = [
     alt: 'Youth and believers taking notes and bowing in prayer during fellowship',
     caption: 'Discipleship & Note-Taking in the Word',
     category: 'Discipleship',
+    tags: ['Women'],
     objectPosition: 'center top',
     span: 'standard',
   },
@@ -257,6 +261,7 @@ export const galleryItems = [
     alt: 'Portrait of Kabasuga Sarah, Outreach Coordinator at Kawaala Gospel Center Church',
     caption: 'Kabasuga Sarah, Outreach Coordinator',
     category: 'Leadership',
+    tags: ['Women'],
     objectPosition: 'center top',
     span: 'portrait',
   },
