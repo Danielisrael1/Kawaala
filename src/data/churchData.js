@@ -38,7 +38,7 @@ export const additionalLeaders = [
   },
   { title: 'Evangelist', name: 'Judith Nakandi', image: evangelistJudith },
   { title: "Children's Choir", name: 'Heavens Army', image: heavensArmyChoir },
-  { title: 'Church Administrator', name: 'Kabajungu Blessed Kellen', image: kabajunguKellen },
+  { title: 'Minister', name: 'Kabajungu Blessed Kellen', image: kabajunguKellen },
   { title: 'Minister', name: 'Katusabe Chrispine', image: ministerChrispine },
   { title: 'Minister', name: 'Muhumuza Esther', image: ministerEsther },
   { title: 'Pastor', name: 'Isaac Mugwanya', image: pastorIsaac },
