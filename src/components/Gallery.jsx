@@ -2,7 +2,16 @@ import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { galleryItems } from '../data/churchData';
 
-const categories = ['All', 'Worship', 'Fellowship', 'The Word', 'Ministry', 'Leadership'];
+const categories = [
+  'All',
+  'Worship',
+  'Fellowship',
+  'The Word',
+  'Ministry',
+  'Leadership',
+  'Children',
+  'Women',
+];
 const INITIAL_ALL_COUNT = 6;
 
 export default function Gallery() {
@@ -24,7 +33,10 @@ export default function Gallery() {
               item.category === 'Discipleship'
             );
           }
-          return item.category === activeCategory;
+          return (
+            item.category === activeCategory ||
+            item.tags?.includes(activeCategory)
+          );
         });
 
   const canExpandAll =
@@ -100,7 +112,9 @@ export default function Gallery() {
               </div>
               <div className="gallery-meta">
                 <span className="gallery-caption">{item.caption}</span>
-                <span className="gallery-cat">{item.category}</span>
+                <span className="gallery-cat">
+                  {item.tags?.includes(activeCategory) ? activeCategory : item.category}
+                </span>
               </div>
             </button>
           ))}
@@ -135,7 +149,11 @@ export default function Gallery() {
             </div>
             <div className="lightbox-footer">
               <div>
-                <div className="gallery-cat">{activePhoto.category}</div>
+                <div className="gallery-cat">
+                  {activePhoto.tags?.includes(activeCategory)
+                    ? activeCategory
+                    : activePhoto.category}
+                </div>
                 <div className="gallery-caption">{activePhoto.caption}</div>
               </div>
               <div className="lightbox-controls">

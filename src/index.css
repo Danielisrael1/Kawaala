@@ -823,14 +823,10 @@ html.has-scroll-reveal main > section[data-scroll-reveal].is-visible {
   color: var(--ink-primary);
 }
 
-.leader-spotlight-row {
+.additional-leadership {
   margin-top: 52px;
   padding-top: 44px;
   border-top: 1px solid var(--border-subtle);
-}
-
-.additional-leadership {
-  margin-top: 44px;
 }
 
 .additional-leadership-heading {
