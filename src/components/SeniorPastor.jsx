@@ -63,7 +63,7 @@ export default function SeniorPastor() {
           </h3>
           <div className="additional-leaders-grid">
             {additionalLeaders.map(({ title, name, image }) => (
-              <article key={title} className="leader-card">
+              <article key={`${title}-${name}`} className="leader-card">
                 <div className="leader-card-photo">
                   <img
                     src={image}

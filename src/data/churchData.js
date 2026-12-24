@@ -8,6 +8,13 @@ import welcomeNoticeboard from '../assets/images/welcome-noticeboard.jpg';
 import churchMinister from '../assets/images/church-minister.jpg';
 import youthPastorPortrait from '../assets/images/youth-pastor.jpg';
 import churchAdministratorPortrait from '../assets/images/church-administrator.jpg';
+import evangelistJudith from '../assets/images/Evangelist Judith Nakandi.JPG.jpeg';
+import heavensArmyChoir from '../assets/images/Heavens army (children’s choir).JPG.jpeg';
+import kabajunguKellen from '../assets/images/Kabajungu Blessed Kellen.jpg';
+import ministerChrispine from '../assets/images/Minister Katusabe Chrispine.JPG.jpeg';
+import ministerEsther from '../assets/images/Minister muhumuza Esther.JPG.jpeg';
+import pastorIsaac from '../assets/images/Pastor Isaac Mugwanya.JPG.jpeg';
+import womensMinistry from '../assets/images/womens ministry.JPG.jpeg';
 
 export const churchInfo = {
   name: 'Kawaala Gospel Center Church',
@@ -29,6 +36,13 @@ export const additionalLeaders = [
     name: 'Kabajumba Michelle',
     image: churchAdministratorPortrait,
   },
+  { title: 'Evangelist', name: 'Judith Nakandi', image: evangelistJudith },
+  { title: "Children's Choir", name: 'Heavens Army', image: heavensArmyChoir },
+  { title: 'Church Administrator', name: 'Kabajungu Blessed Kellen', image: kabajunguKellen },
+  { title: 'Minister', name: 'Katusabe Chrispine', image: ministerChrispine },
+  { title: 'Minister', name: 'Muhumuza Esther', image: ministerEsther },
+  { title: 'Pastor', name: 'Isaac Mugwanya', image: pastorIsaac },
+  { title: "Women's Ministry", name: 'Women’s Ministry', image: womensMinistry },
 ];
 
 export const aboutParagraphs = [
@@ -194,6 +208,13 @@ export const churchPhotos = {
   welcomeNoticeboard,
   churchMinister,
   bishopPortrait,
+  evangelistJudith,
+  heavensArmyChoir,
+  kabajunguKellen,
+  ministerChrispine,
+  ministerEsther,
+  pastorIsaac,
+  womensMinistry,
 };
 
 export const galleryItems = [
@@ -267,6 +288,69 @@ export const galleryItems = [
     caption: 'Bishop Kyebambe Stephen, Senior Pastor',
     category: 'Leadership',
     objectPosition: 'center top',
+    span: 'portrait',
+  },
+  {
+    id: 'evangelist-judith-nakandi',
+    src: evangelistJudith,
+    alt: 'Evangelist Judith Nakandi serving in ministry at Kawaala Gospel Center Church',
+    caption: 'Evangelist Judith Nakandi',
+    category: 'Leadership',
+    objectPosition: 'center center',
+    span: 'portrait',
+  },
+  {
+    id: 'heavens-army-choir',
+    src: heavensArmyChoir,
+    alt: "Heavens Army children's choir at Kawaala Gospel Center Church",
+    caption: 'Heavens Army, Children’s Choir',
+    category: 'Leadership',
+    objectPosition: 'center center',
+    span: 'portrait',
+  },
+  {
+    id: 'kabajungu-blessed-kellen',
+    src: kabajunguKellen,
+    alt: 'Kabajungu Blessed Kellen serving at Kawaala Gospel Center Church',
+    caption: 'Kabajungu Blessed Kellen',
+    category: 'Leadership',
+    objectPosition: 'center top',
+    span: 'portrait',
+  },
+  {
+    id: 'minister-katusabe-chrispine',
+    src: ministerChrispine,
+    alt: 'Minister Katusabe Chrispine at Kawaala Gospel Center Church',
+    caption: 'Minister Katusabe Chrispine',
+    category: 'Leadership',
+    objectPosition: 'center center',
+    span: 'portrait',
+  },
+  {
+    id: 'minister-muhumuza-esther',
+    src: ministerEsther,
+    alt: 'Minister Muhumuza Esther at Kawaala Gospel Center Church',
+    caption: 'Minister Muhumuza Esther',
+    category: 'Leadership',
+    objectPosition: 'center top',
+    span: 'portrait',
+  },
+  {
+    id: 'pastor-isaac-mugwanya',
+    src: pastorIsaac,
+    alt: 'Pastor Isaac Mugwanya at Kawaala Gospel Center Church',
+    caption: 'Pastor Isaac Mugwanya',
+    category: 'Leadership',
+    objectPosition: 'center top',
+    span: 'portrait',
+  },
+  {
+    id: 'womens-ministry',
+    src: womensMinistry,
+    alt: 'Women’s Ministry at Kawaala Gospel Center Church',
+    caption: 'Women’s Ministry',
+    category: 'Leadership',
+    objectPosition: 'center center',
     span: 'portrait',
   },
 ];
