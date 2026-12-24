@@ -1,5 +1,5 @@
 import worshipCongregation from '../assets/images/worship-congregation.jpg';
-import bishopPortrait from '../assets/images/bishop-kyembabe-stephen.jpg';
+import bishopPortrait from '../assets/images/bishop-kyebambe-stephen.jpg';
 import worshipTeam from '../assets/images/worship-team.jpg';
 import sanctuaryFellowship from '../assets/images/sanctuary-fellowship.jpg';
 import prayerTeaching from '../assets/images/prayer-teaching.jpg';
@@ -35,7 +35,7 @@ export const aboutParagraphs = [
   'Kawaala Gospel Center Church is a Christ-centered, Bible-believing Christian church committed to preaching the Gospel of Jesus Christ, making disciples, building strong Christian families and transforming lives through the power of the Holy Spirit.',
   "We believe that Jesus Christ is the foundation of our faith and that every person deserves an opportunity to experience God's love, receive salvation and grow in a personal relationship with Him.",
   'Our church exists to create an environment where people from all walks of life can encounter God, discover their God-given purpose, grow spiritually and become effective witnesses of Jesus Christ in their communities.',
-  'Under the spiritual leadership of Bishop Kyembabe Stephen, our Senior Pastor, Kawaala Gospel Center Church is committed to biblical teaching, prayer, worship, evangelism, discipleship and community transformation.',
+  'Under the spiritual leadership of Bishop Kyebambe Stephen, our Senior Pastor, Kawaala Gospel Center Church is committed to biblical teaching, prayer, worship, evangelism, discipleship and community transformation.',
   'We welcome individuals, families, young people and everyone seeking to know God more deeply. Whether you are new to Christianity, looking for a church family or seeking spiritual growth, there is a place for you at Kawaala Gospel Center Church.',
 ];
 
@@ -96,10 +96,10 @@ export const coreValues = [
 
 export const seniorPastor = {
   title: 'Senior Pastor',
-  name: 'Bishop Kyembabe Stephen',
+  name: 'Bishop Kyebambe Stephen',
   image: bishopPortrait,
   paragraphs: [
-    'Kawaala Gospel Center Church is under the spiritual leadership of Bishop Kyembabe Stephen, our Senior Pastor.',
+    'Kawaala Gospel Center Church is under the spiritual leadership of Bishop Kyebambe Stephen, our Senior Pastor.',
     "His leadership is committed to the spiritual growth of believers, biblical teaching, prayer, evangelism and the advancement of God's Kingdom.",
     'Through the ministry of the church, we seek to raise committed disciples of Jesus Christ who will faithfully serve God and positively influence their families, churches and communities.',
   ],
@@ -263,8 +263,8 @@ export const galleryItems = [
   {
     id: 'bishop-portrait',
     src: bishopPortrait,
-    alt: 'Portrait of Senior Pastor Bishop Kyembabe Stephen',
-    caption: 'Bishop Kyembabe Stephen, Senior Pastor',
+    alt: 'Portrait of Senior Pastor Bishop Kyebambe Stephen',
+    caption: 'Bishop Kyebambe Stephen, Senior Pastor',
     category: 'Leadership',
     objectPosition: 'center top',
     span: 'portrait',

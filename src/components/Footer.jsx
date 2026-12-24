@@ -65,7 +65,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <span>{churchInfo.name} · Kawaala</span>
-          <span>Under the spiritual leadership of Bishop Kyembabe Stephen</span>
+          <span>Under the spiritual leadership of Bishop Kyebambe Stephen</span>
         </div>
       </div>
     </footer>

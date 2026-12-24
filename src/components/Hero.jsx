@@ -35,7 +35,7 @@ export default function Hero() {
         <div className="hero-glass-bar" aria-label="Church highlights">
           <div className="hero-bar-item">
             <span className="hero-bar-label">Senior Pastor</span>
-            <span className="hero-bar-value">Bishop Kyembabe Stephen</span>
+            <span className="hero-bar-value">Bishop Kyebambe Stephen</span>
           </div>
           <div className="hero-bar-item">
             <span className="hero-bar-label">Weekly Gatherings</span>
