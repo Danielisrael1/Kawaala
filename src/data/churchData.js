@@ -17,8 +17,8 @@ import pastorIsaac from '../assets/images/Pastor Isaac Mugwanya.JPG.jpeg';
 import womensMinistry from '../assets/images/womens ministry.JPG.jpeg';
 
 export const churchInfo = {
-  name: 'Kawaala Gospel Center Church',
-  shortName: 'Kawaala Gospel Center Church',
+  name: 'GOSPEL CENTER CHURCH KAWAALA',
+  shortName: 'GOSPEL CENTER CHURCH KAWAALA',
   location: 'Faith · Hope · Love · Transformation',
   subtitle: 'A Place of Faith, Hope, Love and Transformation',
   closingTagline: "Growing in Christ, Transforming Lives and Advancing God's Kingdom.",
@@ -46,11 +46,11 @@ export const additionalLeaders = [
 ];
 
 export const aboutParagraphs = [
-  'Kawaala Gospel Center Church is a Christ-centered, Bible-believing Christian church committed to preaching the Gospel of Jesus Christ, making disciples, building strong Christian families and transforming lives through the power of the Holy Spirit.',
+  'GOSPEL CENTER CHURCH KAWAALA is a Christ-centered, Bible-believing Christian church committed to preaching the Gospel of Jesus Christ, making disciples, building strong Christian families and transforming lives through the power of the Holy Spirit.',
   "We believe that Jesus Christ is the foundation of our faith and that every person deserves an opportunity to experience God's love, receive salvation and grow in a personal relationship with Him.",
   'Our church exists to create an environment where people from all walks of life can encounter God, discover their God-given purpose, grow spiritually and become effective witnesses of Jesus Christ in their communities.',
-  'Under the spiritual leadership of Bishop Kyebambe Stephen, our Senior Pastor, Kawaala Gospel Center Church is committed to biblical teaching, prayer, worship, evangelism, discipleship and community transformation.',
-  'We welcome individuals, families, young people and everyone seeking to know God more deeply. Whether you are new to Christianity, looking for a church family or seeking spiritual growth, there is a place for you at Kawaala Gospel Center Church.',
+  'Under the spiritual leadership of Bishop Kyebambe Stephen, our Senior Pastor, GOSPEL CENTER CHURCH KAWAALA is committed to biblical teaching, prayer, worship, evangelism, discipleship and community transformation.',
+  'We welcome individuals, families, young people and everyone seeking to know God more deeply. Whether you are new to Christianity, looking for a church family or seeking spiritual growth, there is a place for you at GOSPEL CENTER CHURCH KAWAALA.',
 ];
 
 export const visionStatement =
@@ -113,7 +113,7 @@ export const seniorPastor = {
   name: 'Bishop Kyebambe Stephen',
   image: bishopPortrait,
   paragraphs: [
-    'Kawaala Gospel Center Church is under the spiritual leadership of Bishop Kyebambe Stephen, our Senior Pastor.',
+    'GOSPEL CENTER CHURCH KAWAALA is under the spiritual leadership of Bishop Kyebambe Stephen, our Senior Pastor.',
     "His leadership is committed to the spiritual growth of believers, biblical teaching, prayer, evangelism and the advancement of God's Kingdom.",
     'Through the ministry of the church, we seek to raise committed disciples of Jesus Christ who will faithfully serve God and positively influence their families, churches and communities.',
   ],
@@ -171,7 +171,7 @@ export const beliefs = [
 export const welcomeContent = {
   heading: 'You Are Welcome!',
   paragraphs: [
-    'At Kawaala Gospel Center Church, we believe that church is more than a building; it is a family of believers growing together in Christ.',
+    'At GOSPEL CENTER CHURCH KAWAALA, we believe that church is more than a building; it is a family of believers growing together in Christ.',
     'Come and experience meaningful worship, biblical teaching, prayer, fellowship and spiritual growth.',
   ],
 };
@@ -221,7 +221,7 @@ export const galleryItems = [
   {
     id: 'worship-congregation',
     src: worshipCongregation,
-    alt: 'Congregation standing with hands raised in prayer and worship inside Kawaala Gospel Center Church',
+    alt: 'Congregation standing with hands raised in prayer and worship inside GOSPEL CENTER CHURCH KAWAALA',
     caption: 'United in Prayer & Praise',
     category: 'Worship',
     objectPosition: 'center center',
@@ -230,7 +230,7 @@ export const galleryItems = [
   {
     id: 'worship-team',
     src: worshipTeam,
-    alt: 'Worship leader and singers leading praise with live drums at Kawaala Gospel Center Church',
+    alt: 'Worship leader and singers leading praise with live drums at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Praise & Worship Ministry',
     category: 'Ministry',
     objectPosition: 'center top',
@@ -239,7 +239,7 @@ export const galleryItems = [
   {
     id: 'sanctuary-fellowship',
     src: sanctuaryFellowship,
-    alt: 'Families, parents, and children seated together during Sunday service at Kawaala Gospel Center Church',
+    alt: 'Families, parents, and children seated together during Sunday service at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Families Growing Together in Christ',
     category: 'Fellowship',
     objectPosition: 'center center',
@@ -266,7 +266,7 @@ export const galleryItems = [
   {
     id: 'welcome-noticeboard',
     src: welcomeNoticeboard,
-    alt: 'Smiling church member standing beside the Kawaala Gospel Center Church service notice board',
+    alt: 'Smiling church member standing beside the GOSPEL CENTER CHURCH KAWAALA service notice board',
     caption: 'Warm Hospitality in Kawaala',
     category: 'Community',
     objectPosition: 'center top',
@@ -275,7 +275,7 @@ export const galleryItems = [
   {
     id: 'church-minister',
     src: churchMinister,
-    alt: 'Portrait of Kabasuga Sarah, Outreach Coordinator at Kawaala Gospel Center Church',
+    alt: 'Portrait of Kabasuga Sarah, Outreach Coordinator at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Kabasuga Sarah, Outreach Coordinator',
     category: 'Leadership',
     objectPosition: 'center top',
@@ -293,7 +293,7 @@ export const galleryItems = [
   {
     id: 'evangelist-judith-nakandi',
     src: evangelistJudith,
-    alt: 'Evangelist Judith Nakandi serving in ministry at Kawaala Gospel Center Church',
+    alt: 'Evangelist Judith Nakandi serving in ministry at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Evangelist Judith Nakandi',
     category: 'Leadership',
     objectPosition: 'center center',
@@ -302,7 +302,7 @@ export const galleryItems = [
   {
     id: 'heavens-army-choir',
     src: heavensArmyChoir,
-    alt: "Heavens Army children's choir at Kawaala Gospel Center Church",
+    alt: "Heavens Army children's choir at GOSPEL CENTER CHURCH KAWAALA",
     caption: 'Heavens Army, Children’s Choir',
     category: 'Leadership',
     objectPosition: 'center center',
@@ -311,7 +311,7 @@ export const galleryItems = [
   {
     id: 'kabajungu-blessed-kellen',
     src: kabajunguKellen,
-    alt: 'Kabajungu Blessed Kellen serving at Kawaala Gospel Center Church',
+    alt: 'Kabajungu Blessed Kellen serving at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Kabajungu Blessed Kellen',
     category: 'Leadership',
     objectPosition: 'center top',
@@ -320,7 +320,7 @@ export const galleryItems = [
   {
     id: 'minister-katusabe-chrispine',
     src: ministerChrispine,
-    alt: 'Minister Katusabe Chrispine at Kawaala Gospel Center Church',
+    alt: 'Minister Katusabe Chrispine at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Minister Katusabe Chrispine',
     category: 'Leadership',
     objectPosition: 'center center',
@@ -329,7 +329,7 @@ export const galleryItems = [
   {
     id: 'minister-muhumuza-esther',
     src: ministerEsther,
-    alt: 'Minister Muhumuza Esther at Kawaala Gospel Center Church',
+    alt: 'Minister Muhumuza Esther at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Minister Muhumuza Esther',
     category: 'Leadership',
     objectPosition: 'center top',
@@ -338,7 +338,7 @@ export const galleryItems = [
   {
     id: 'pastor-isaac-mugwanya',
     src: pastorIsaac,
-    alt: 'Pastor Isaac Mugwanya at Kawaala Gospel Center Church',
+    alt: 'Pastor Isaac Mugwanya at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Pastor Isaac Mugwanya',
     category: 'Leadership',
     objectPosition: 'center top',
@@ -347,7 +347,7 @@ export const galleryItems = [
   {
     id: 'womens-ministry',
     src: womensMinistry,
-    alt: 'Women’s Ministry at Kawaala Gospel Center Church',
+    alt: 'Women’s Ministry at GOSPEL CENTER CHURCH KAWAALA',
     caption: 'Women’s Ministry',
     category: 'Leadership',
     objectPosition: 'center center',

@@ -20,7 +20,7 @@ export default function AboutAndVision() {
           <div>
             <span className="kicker">About Us</span>
             <h2 className="section-heading" style={{ marginTop: 12 }}>
-              About Kawaala Gospel Center Church
+              About GOSPEL CENTER CHURCH KAWAALA
             </h2>
             <div className="about-prose">
               {visibleParagraphs.map((paragraph, idx) => (
@@ -51,7 +51,7 @@ export default function AboutAndVision() {
           <figure className="framed-photo" style={{ margin: 0 }}>
             <img
               src={churchPhotos.sanctuaryFellowship}
-              alt="Families and children gathered together in Sunday worship at Kawaala Gospel Center Church"
+              alt="Families and children gathered together in Sunday worship at GOSPEL CENTER CHURCH KAWAALA"
             />
             <figcaption>
               Building strong Christian families and a welcoming church home for all generations.
@@ -70,7 +70,7 @@ export default function AboutAndVision() {
             <div className="vision-photo">
               <img
                 src={churchPhotos.communityGathering}
-                alt="Believers studying Scripture and praying together at Kawaala Gospel Center Church"
+                alt="Believers studying Scripture and praying together at GOSPEL CENTER CHURCH KAWAALA"
               />
             </div>
           </div>

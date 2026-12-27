@@ -9,7 +9,7 @@ export default function SeniorPastor() {
             <div className="pastor-portrait-frame">
               <img
                 src={seniorPastor.image}
-                alt={`${seniorPastor.name}, ${seniorPastor.title} of Kawaala Gospel Center Church`}
+                alt={`${seniorPastor.name}, ${seniorPastor.title} of GOSPEL CENTER CHURCH KAWAALA`}
               />
             </div>
             <figcaption className="pastor-portrait-caption">
@@ -39,7 +39,7 @@ export default function SeniorPastor() {
             <div className="leader-card-photo">
               <img
                 src={outreachCoordinator.image}
-                alt={`${outreachCoordinator.name}, ${outreachCoordinator.title} at Kawaala Gospel Center Church`}
+                alt={`${outreachCoordinator.name}, ${outreachCoordinator.title} at GOSPEL CENTER CHURCH KAWAALA`}
               />
             </div>
             <div className="leader-card-body">
@@ -67,7 +67,7 @@ export default function SeniorPastor() {
                 <div className="leader-card-photo">
                   <img
                     src={image}
-                    alt={`${name}, ${title} at Kawaala Gospel Center Church`}
+                    alt={`${name}, ${title} at GOSPEL CENTER CHURCH KAWAALA`}
                     loading="lazy"
                   />
                 </div>

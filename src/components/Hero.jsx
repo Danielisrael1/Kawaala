@@ -14,7 +14,7 @@ export default function Hero() {
 
       <div className="container hero-content-wrap">
         <div className="hero-copy">
-          <span className="kicker kicker--light">Kawaala Gospel Center Church</span>
+          <span className="kicker kicker--light">GOSPEL CENTER CHURCH KAWAALA</span>
           <h1 className="display-title hero-title">
             A Place of <em>Faith, Hope, Love</em> and Transformation.
           </h1>

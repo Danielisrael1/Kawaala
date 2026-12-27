@@ -15,7 +15,7 @@ export default function CoreValues() {
             </h2>
           </div>
           <p className="section-header-desc">
-            Every gathering, ministry, and act of service at Kawaala Gospel Center Church
+            Every gathering, ministry, and act of service at GOSPEL CENTER CHURCH KAWAALA
             flows from our shared commitment to Christ and His Word.
           </p>
         </div>
@@ -24,7 +24,7 @@ export default function CoreValues() {
           <article className="value-cell value-cell--feature">
             <img
               src={churchPhotos.worshipTeam}
-              alt="Worship team leading praise at Kawaala Gospel Center Church"
+              alt="Worship team leading praise at GOSPEL CENTER CHURCH KAWAALA"
               className="value-feature-img"
             />
             <div className="value-feature-copy">
